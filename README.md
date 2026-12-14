@@ -10,6 +10,13 @@ Bu depo, `openai/whisper-large-v3-turbo` modelini Türkçe telefon ve karşılı
 
 > Ana sonuç: A7 staged domain adaptation, kontrollü seride en iyi Phone WER sonucunu verdi; ancak CV Scripted gibi genel-domain ölçütlerinde maliyet oluştu. Tek bir adapter bütün Türkçe konuşma türlerinde en iyi değildir.
 
+## Yayımlanan genel Türkçe modeller
+
+- **[WhisperTurbo-FP](https://huggingface.co/darkem0/whisperturbo-fp)** · Güncel model ağırlıkları, değerlendirmeler ve çalıştırma tarifleri. [Kod ve yerel entegrasyonlar](https://github.com/Darkem0/whisperturbo-fp) · [Sürümlenmiş kurulum paketi](https://github.com/Darkem0/whisperturbo-fp/releases/tag/v0.1.0)
+- **[Whisper Large-v3 Turbo Turkish (V41)](https://huggingface.co/darkem0/whisper-large-v3-turbo-turkish)** · Önceki açık ağırlık yayını ve bu sürüme ait ölçümler.
+
+A0–A7 sonuçları bu araştırmadaki kontrollü telefon alanı deneylerine aittir. Yukarıdaki yayınların ölçümleri kendi model kartlarında yer alır.
+
 ## Nihai makale ve hızlı rehberler
 
 - **[Türkçe Telefon-Benzeri Konuşmalar için Whisper Large-v3-Turbo Uyarlaması](paper/final_manuscript_tr.md)**
